@@ -49,7 +49,17 @@ namespace MauiAppTempoAgora.Services
                         sunrise = sunrise.ToString(),
                         sunset = sunset.ToString(),
                     };// Fecha obj tempo
-                }// Fecha if se o status do servidor foi de sucesso
+                }// Fecha if se o status do servidor foi de sucessoo
+
+                else
+                {
+                   await Application.Current.MainPage.DisplayAlert(
+                "Erro de conexão",
+                $"Não foi possível obter os dados. Código: {(int)resp.StatusCode}",
+                "OK"
+    );
+                    return null;
+                }
             } // fecha laço using
             
             return t;
