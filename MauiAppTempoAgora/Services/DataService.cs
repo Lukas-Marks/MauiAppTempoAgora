@@ -49,7 +49,7 @@ namespace MauiAppTempoAgora.Services
                         sunrise = sunrise.ToString(),
                         sunset = sunset.ToString(),
                     };// Fecha obj tempo
-                }// Fecha if se o status do servidor foi de sucessoo
+                }// Fecha if se o status do servidor foi de sucesso
 
                 else
                 {
